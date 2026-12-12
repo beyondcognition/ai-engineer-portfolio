@@ -37,5 +37,5 @@ Python · GCP (BigQuery, Vertex AI, Cloud Run) · FastAPI · Docker
 
 ## Follow the build
 
-I'm learning in public as **DataWithAtul** — progress, mistakes and lessons from each project.
+I'm learning in public as **DataWithAtul** - progress, mistakes and lessons from each project.
 <!-- TODO: add LinkedIn / DataWithAtul links -->
